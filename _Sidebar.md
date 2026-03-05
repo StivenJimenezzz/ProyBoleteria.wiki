@@ -1,5 +1,5 @@
 **Requerimientos**
-* [Requerimientos] (Requerimientos)
+* [Requerimientos](Requerimientos)
 * [Descripcion](Descripcion)
 
 
