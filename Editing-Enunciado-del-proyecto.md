@@ -2,21 +2,30 @@
 
 ## Descripción del Proyecto
 
-Deivid es un apasionado organizador de eventos que ha dedicado los últimos años a coordinar conciertos, conferencias y obras de teatro en su ciudad. Con el crecimiento de su emprendimiento, se ha enfrentado a un problema recurrente: la gestión manual de la venta de boletos se ha vuelto caótica e ineficiente. Constantemente pierde el control de cuántas entradas ha vendido, qué zonas están disponibles y, lo peor de todo, ha tenido problemas con sobreventa de boletos en eventos importantes, generando molestias en los asistentes y dañando su reputación. Para solucionar este problema, un colega le recomendó desarrollar un sistema digital que le permita automatizar y controlar todo el proceso de boletería.
+Stiven es un organizador de eventos muy dedicado que en los últimos años se ha encargado de planificar conciertos, conferencias y presentaciones teatrales en su ciudad. Con el crecimiento de su emprendimiento, ha empezado a notar un problema constante: el manejo manual de la venta de boletas se ha vuelto desordenado y poco práctico. Muchas veces pierde el control de cuántas entradas ha vendido, qué zonas todavía tienen disponibilidad y, en algunos eventos importantes, incluso ha ocurrido sobreventa de boletos. Esto ha generado molestias entre los asistentes y ha afectado la imagen de su negocio.
 
-Deivid necesita una plataforma donde él y su equipo puedan crear y gestionar eventos de manera sencilla. Para cada evento, requiere almacenar información como el nombre, fecha, hora, lugar y patrocinador. Además, necesita configurar la disponibilidad de boletas por zonas, con cantidades específicas para cada una: el precio sera 200 por boletas para la zona A, 100 para la zona B y 50 para la zona C**. La idea es que el sistema le permita crear nuevos eventos en cualquier momento, pero también debe poder modificar sus datos o incluso cancelar eventos si las circunstancias lo requieren.
+Para resolver esta situación, un amigo le sugirió crear un sistema digital que le permita automatizar y administrar de manera más eficiente todo el proceso de venta de entradas.
 
-Cuando los asistentes acceden al sistema, Deivid quiere que puedan ver un listado claro de todos los eventos disponibles, con información actualizada de cuántas boletas quedan en cada zona (**RF-05: Listar Eventos Disponibles**). Desde esta vista, los usuarios deben poder seleccionar un evento e iniciar el proceso de compra. Para cada compra, el sistema debe registrar el nombre del comprador, su número de identificación, la zona seleccionada y la cantidad de boletas (con un máximo de 10 por compra). Los usuarios pueden comprar boletas de diferentes zonas en una misma transacción (**RF-02: Comprar Boletas**).
+Stiven necesita una plataforma donde él y su equipo puedan crear y administrar eventos de forma sencilla. Para cada evento es necesario guardar información como el nombre, la fecha, la hora, el lugar donde se realizará y el patrocinador. También debe poder definir la cantidad de boletas disponibles por zonas, asignando precios específicos para cada una: zona A con un valor de 200 por boleta, zona B con un valor de 100 y zona C con un valor de 50.
 
-Una vez que el usuario realiza la solicitud de compra, las boletas deben quedar en estado **"reservado" durante 24 horas**. Este tiempo debe ser configurable mediante un archivo de propiedades del sistema. Si el pago no se reporta dentro de ese período, el sistema debe liberar automáticamente las boletas para que estén disponibles nuevamente para otros compradores (**RF-02: Condiciones**).
+El sistema debe permitir registrar nuevos eventos en cualquier momento, pero también debe ofrecer la posibilidad de modificar la información o cancelar un evento si se presenta alguna situación que lo requiera.
 
-Deivid también necesita que los usuarios puedan reportar sus pagos. Para ello, el sistema debe permitir ingresar el número de identificación del comprador y el número de comprobante de pago. El sistema debe verificar que el usuario exista y que el valor pagado coincida con el valor de las boletas reservadas, cambiando el estado de las boletas a **"pagadas"** si todo está correcto (**RF-03: Reportar Pago**).
+Cuando los usuarios ingresen al sistema, Stiven quiere que puedan visualizar un listado claro de los eventos disponibles, mostrando información actualizada sobre la cantidad de boletas restantes en cada zona (RF-05: Listar Eventos Disponibles). Desde esta sección, los usuarios podrán seleccionar un evento e iniciar el proceso de compra.
 
-Para mantener informados a los asistentes, Deivid quiere que cada usuario pueda consultar el historial de sus compras, viendo detalles como el nombre del evento, número de boletas compradas, ubicaciones específicas, valor total, estado de la compra (**Reservada, Pagada o Cancelada por no pago**) y fecha del evento. Todo esto debe mostrarse ordenado de la compra más reciente a la más antigua (**RF-04: Consultar Compras Realizadas**).
+Durante la compra, el sistema deberá registrar datos como el nombre del comprador, su número de identificación, la zona elegida y la cantidad de boletas solicitadas, teniendo en cuenta que el máximo permitido será 10 boletas por compra. Además, los usuarios podrán adquirir entradas de diferentes zonas dentro de la misma transacción (RF-02: Comprar Boletas).
 
-Con toda esta información, Deivid quisiera que el sistema le permita hacer las siguientes búsquedas y consultas:
+Una vez realizada la solicitud de compra, las boletas quedarán en estado “reservado” durante un período de 24 horas. Este tiempo deberá poder configurarse mediante un archivo de propiedades del sistema. Si el pago no se reporta dentro de ese plazo, el sistema liberará automáticamente las boletas para que puedan ser compradas nuevamente por otros usuarios (RF-02: Condiciones).
 
-- Buscar eventos disponibles utilizando una parte del nombre del evento.
-- Consultar la disponibilidad de boletas por zona para un evento específico.
-- Buscar compras realizadas utilizando el nombre del comprador o número de identificación.
-- Visualizar reportes de ventas totales por evento y por zona.
+Stiven también necesita que los compradores puedan registrar sus pagos. Para esto, el sistema deberá permitir ingresar el número de identificación del comprador y el número del comprobante de pago. Luego, el sistema verificará que el usuario exista y que el valor pagado corresponda al total de las boletas reservadas. Si la información es correcta, el estado de las boletas cambiará a “pagadas” (RF-03: Reportar Pago).
+
+Para mantener informados a los asistentes, Stiven quiere que cada usuario pueda consultar el historial de sus compras. En esta sección se deberán mostrar detalles como el nombre del evento, la cantidad de boletas adquiridas, las ubicaciones específicas, el valor total pagado, el estado de la compra (Reservada, Pagada o Cancelada por falta de pago) y la fecha del evento. Esta información debe aparecer ordenada desde la compra más reciente hasta la más antigua (RF-04: Consultar Compras Realizadas).
+
+Con toda esta información, Stiven también desea que el sistema permita realizar diferentes búsquedas y consultas, entre ellas:
+
+-Buscar eventos disponibles utilizando una parte del nombre del evento.
+
+-Consultar la disponibilidad de boletas por zona para un evento específico.
+
+-Buscar compras realizadas utilizando el nombre del comprador o su número de identificación.
+
+-Visualizar reportes de ventas totales por evento y también por zona.
