@@ -1,7 +1,5 @@
 # Requerimientos del Sistema
 
-Deivid - edited just now · **1 revisión**
-
 | Código | Descripción | Rol | Usuario Funcional |
 |--------|-------------|-----|-------------------|
 | **RQ-01** | Como usuario quiero crear un evento con hora, nombre del evento, fecha, lugar y patrocinador del evento, número de boletas y número de boletas por cada una de las 3 ubicaciones. Zona A: su precio es de 200, Zona B: su precio es de 100, Zona C: su precio es de 50. | @Stiven | Administrador |
