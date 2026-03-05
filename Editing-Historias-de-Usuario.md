@@ -1,9 +1,5 @@
 # Historias de Usuario
 
-Vinni - edited just now · **1 revision**
-
-Esta página documenta las historias de usuario para el proyecto, siguiendo las mejores prácticas ágiles y el criterio **INVEST** (Independent, Negotiable, Valuable, Estimable, Small, Testable).
-
 ## Lista de Historias de Usuario
 
 | Código | Nombre | Descripción (Como... quiero... para...) | PU (Talla) | Prioridad | Responsable |
