@@ -1,1 +1,1 @@
-Welcome to the ProyBoleteria wiki!
+Bienvenido a el Proyecto de Boleteria!!!!
